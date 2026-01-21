@@ -1,0 +1,131 @@
+:root {
+    --bg: #000000;
+    --primary: #ffffff;
+    --secondary: #666666;
+    --border: #222222;
+    --font-main: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--primary);
+    font-family: var(--font-main);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Grid Logic to prevent the "Word File" look */
+.grid-layout {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    padding: 4rem 0;
+    gap: 2rem;
+}
+
+.border-bottom {
+    border-bottom: 1px solid var(--border);
+}
+
+.mono-label {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--secondary);
+}
+
+/* Header Styling */
+h1 {
+    font-size: clamp(3rem, 10vw, 6rem);
+    font-weight: 900;
+    letter-spacing: -4px;
+    line-height: 0.9;
+    margin-bottom: 2rem;
+}
+
+.main-bio {
+    font-size: 1.5rem;
+    color: var(--secondary);
+    max-width: 600px;
+}
+
+.white {
+    color: var(--primary);
+}
+
+/* Social Links */
+.socials {
+    display: flex;
+    gap: 3rem;
+}
+
+.socials a {
+    color: var(--primary);
+    text-decoration: none;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    color: var(--secondary);
+    border-bottom: 1px solid var(--secondary);
+}
+
+/* Projects Grid */
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+}
+
+.project-box h3 {
+    font-size: 1.4rem;
+    margin: 1rem 0;
+}
+
+.project-box p {
+    color: var(--secondary);
+    font-size: 0.95rem;
+}
+
+/* Stack Section */
+.stack-list p {
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    color: var(--primary);
+}
+
+footer {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 850px) {
+    .grid-layout {
+        grid-template-columns: 1fr;
+        padding: 3rem 0;
+    }
+    .project-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    h1 {
+        font-size: 4rem;
+    }
+}
