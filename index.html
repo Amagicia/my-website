@@ -1,67 +1,118 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aman Tiwari | Backend Engineer</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Aman Tiwari | Backend Engineer</title>
+        <link rel="stylesheet" href="style.css" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            /* Ensuring your new project links match the edgy aesthetic */
+            .project-links {
+                margin-top: 1rem;
+                display: flex;
+                gap: 1.5rem;
+            }
 
-    <div class="container">
-        <header class="grid-layout border-bottom">
-            <div class="col-left">
-                <p class="mono-label">Available for work / 2026</p>
-            </div>
-            <div class="col-right">
-                <h1 class="glitch-text">AMAN TIWARI</h1>
-                <p class="main-bio">
-                    Focusing on <span class="white">Backend Architectures</span> with the MERN stack and Flask. 
-                    Currently solving <span class="white">DSA</span> challenges and optimizing system logic.
-                </p>
-            </div>
-        </header>
+            .project-links a {
+                font-family: "JetBrains Mono", monospace;
+                font-size: 0.75rem;
+                text-decoration: none;
+                color: #888;
+                transition: color 0.3s ease;
+            }
 
-        <section class="grid-layout border-bottom">
-            <div class="col-left"><p class="mono-label">Connect</p></div>
-            <div class="col-right socials">
-                <a href="https://github.com/yourusername">GITHUB ↗</a>
-                <a href="https://twitter.com/yourusername">TWITTER ↗</a>
-                <a href="https://linkedin.com/in/yourusername">LINKEDIN ↗</a>
-            </div>
-        </section>
+            .project-links a:hover {
+                color: #fff;
+            }
+        </style>
+    </head>
 
-        <section class="grid-layout border-bottom">
-            <div class="col-left"><p class="mono-label">Selected Work</p></div>
-            <div class="col-right project-grid">
-                
-                <div class="project-box">
-                    <p class="mono-label">01 // AI & VISION</p>
-                    <h3>Real-time Posture Detection</h3>
-                    <p>System developed using MediaPipe and OpenCV to identify and correct human posture in real-time. Heavy focus on low-latency processing.</p>
+    <body>
+        <div class="container">
+            <header class="grid-layout border-bottom">
+                <div class="col-left">
+                    <p class="mono-label">Available for work / 2026</p>
                 </div>
-
-                <div class="project-box">
-                    <p class="mono-label">02 // AUTOMATION</p>
-                    <h3>Attendance via Face-Rec</h3>
-                    <p>Automated attendance pipeline built with Python and Flask. Integrated facial recognition to streamline logging processes.</p>
+                <div class="col-right">
+                    <h1 class="glitch-text">AMAN TIWARI</h1>
+                    <p class="main-bio">
+                        Focusing on
+                        <span class="white">Backend Architectures</span> with
+                        the MERN stack and Flask. Currently solving
+                        <span class="white">DSA</span> challenges and optimizing
+                        system logic.
+                    </p>
                 </div>
+            </header>
 
-            </div>
-        </section>
+            <section class="grid-layout border-bottom">
+                <div class="col-left">
+                    <p class="mono-label">Connect</p>
+                </div>
+                <div class="col-right socials">
+                    <a href="https://github.com/Amagicia" target="_blank"
+                        >GITHUB ↗</a
+                    >
+                    <a href="https://x.com/amn_2605" target="_blank"
+                        >TWITTER ↗</a
+                    >
+                </div>
+            </section>
 
-        <section class="grid-layout">
-            <div class="col-left"><p class="mono-label">Stack</p></div>
-            <div class="col-right stack-list">
-                <p>Node.js — Express — MongoDB — Flask — C++ — Data Structures</p>
-            </div>
-        </section>
+            <section class="grid-layout border-bottom">
+                <div class="col-left">
+                    <p class="mono-label">Selected Work</p>
+                </div>
+                <div class="col-right project-grid">
+                    <div class="project-box">
+                        <p class="mono-label">01 // FULLSTACK</p>
+                        <h3>NotJustBlog</h3>
+                        <p>
+                            A high-performance blogging engine featuring clean
+                            markdown integration and optimized backend routing.
+                        </p>
+                        <div class="project-links">
+                            <a
+                                href="https://notjustblog.onrender.com/"
+                                target="_blank"
+                                >🔗 LIVE LINK</a
+                            >
+                            <a
+                                href="https://github.com/Amagicia/NotJustblog"
+                                target="_blank"
+                                >💻 REPO LINK</a
+                            >
+                        </div>
+                    </div>
 
-        <footer class="mono-label">
-            Built by Aman Tiwari — 2026
-        </footer>
-    </div>
+                    <div class="project-box">
+                        <p class="mono-label">02 // AUTOMATION</p>
+                        <h3>Attendance via Face-Rec</h3>
+                        <p>
+                            Automated attendance pipeline built with Python and
+                            Flask. Integrated facial recognition.
+                        </p>
+                    </div>
+                </div>
+            </section>
 
-</body>
+            <section class="grid-layout">
+                <div class="col-left">
+                    <p class="mono-label">Stack</p>
+                </div>
+                <div class="col-right stack-list">
+                    <p>
+                        Node.js — Express — MongoDB — Flask — C++ — Data
+                        Structures
+                    </p>
+                </div>
+            </section>
+
+            <footer class="mono-label">Built by Aman Tiwari — 2026</footer>
+        </div>
+    </body>
 </html>
